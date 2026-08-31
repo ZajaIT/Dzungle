@@ -891,6 +891,15 @@ nav.scrolled .socials a:nth-child(2){
   gap:20px;
 }
 
+  .payments-mobile{
+  display:none;
+}
+
+.payments-desktop{
+  margin-top:30px;
+  justify-content:center;
+}
+
 .payments span{
   font-family:'Baloo 2',cursive;
   font-size:1.4rem;
@@ -1198,6 +1207,14 @@ footer{
   }
   .video-grid{
   grid-template-columns:1fr;
+}
+
+  .payments-mobile{
+  display:flex;
+}
+
+.payments-desktop{
+  display:none;
 }
 
 }
@@ -1675,7 +1692,7 @@ footer{
   <span>100 Kč / každé hrající si dítě</span>
 </div>
 
-<div class="payments">
+<div class="payments payments-mobile">
 
   <span>
     <i class="fa-solid fa-money-bill-wave"></i>
@@ -1700,11 +1717,30 @@ footer{
 
       <div class="reveal">
 
-        <iframe
-          src="https://maps.google.com/maps?q=Jindřichův%20Hradec%20Vajgar%20649&t=&z=15&ie=UTF8&iwloc=&output=embed">
-        </iframe>
+  <iframe
+    src="https://maps.google.com/maps?q=Jindřichův%20Hradec%20Vajgar%20649&t=&z=15&ie=UTF8&iwloc=&output=embed">
+  </iframe>
 
-      </div>
+  <div class="payments payments-desktop">
+
+    <span>
+      <i class="fa-solid fa-money-bill-wave"></i>
+      Hotovost
+    </span>
+
+    <span>
+      <i class="fa-solid fa-wifi"></i>
+      Bezkontaktní platby
+    </span>
+
+    <span>
+      <i class="fa-regular fa-credit-card"></i>
+      Platební karta
+    </span>
+
+  </div>
+
+</div>
 
     </div>
 

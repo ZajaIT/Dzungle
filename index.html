@@ -1271,6 +1271,431 @@ footer{
 
 }
 
+  /* =========================================
+   TABLET – 769px až 1024px
+========================================= */
+
+@media (min-width:769px) and (max-width:1024px){
+
+  /* ZÁKLADNÍ ROZLOŽENÍ */
+
+  .container{
+    width:90%;
+  }
+
+  section{
+    scroll-margin-top:100px;
+  }
+
+  .section-title{
+    font-size:4rem;
+    margin-bottom:40px;
+  }
+
+
+  /* NAVBAR */
+
+  nav{
+    padding:10px 0;
+  }
+
+  .nav-inner{
+    gap:20px;
+  }
+
+  .logo{
+    flex-shrink:0;
+  }
+
+  .logo img{
+    width:110px;
+  }
+
+  .nav-links,
+  .socials{
+    display:none;
+  }
+
+  .hamburger{
+    display:flex;
+  }
+
+  .hamburger span{
+    width:32px;
+  }
+
+
+  /* OTEVŘENÉ MENU */
+
+  .mobile-menu{
+    gap:24px;
+    padding:100px 20px 30px;
+    overflow-y:auto;
+  }
+
+  .mobile-menu a{
+    font-size:2.2rem;
+  }
+
+  .mobile-socials{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:30px;
+    margin-top:10px;
+  }
+
+  .mobile-socials a{
+    font-size:2rem;
+  }
+
+  .mobile-socials a:nth-child(1){
+    color:#1877f2;
+  }
+
+  .mobile-socials a:nth-child(2){
+    color:#e1306c;
+  }
+
+  body:has(.mobile-menu.active){
+    overflow:hidden;
+  }
+
+
+  /* HERO */
+
+  .hero{
+    min-height:100vh;
+    padding:120px 0 80px;
+    background-position:center;
+    align-items:center;
+  }
+
+  .hero-content{
+    margin:0 auto;
+    max-width:90%;
+    text-align:center;
+  }
+
+  .hero-small{
+    font-size:2.5rem;
+  }
+
+  .hero h1{
+    font-size:clamp(6rem,13vw,8rem);
+    margin:25px 0;
+  }
+
+  .hero p{
+    font-size:1.2rem;
+    max-width:650px;
+    margin:0 auto;
+  }
+
+  .hero-location{
+    font-size:1rem;
+    line-height:1.6;
+    margin-top:25px;
+  }
+
+  .hero-badge{
+    margin-top:35px;
+  }
+
+
+  /* O NÁS */
+
+  .about{
+    padding:90px 0;
+  }
+
+  .about .section-title{
+    text-align:center;
+  }
+
+  .about-layout{
+    grid-template-columns:1fr;
+    gap:40px;
+  }
+
+  .about-text{
+    font-size:1rem;
+    line-height:1.8;
+  }
+
+  .about-images{
+    display:grid;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:20px;
+    min-height:0;
+    padding:15px 0;
+  }
+
+  .about-images img:nth-child(n){
+    position:relative;
+    inset:auto;
+    width:100%;
+    aspect-ratio:1/1;
+    object-fit:cover;
+  }
+
+
+  /* VÝHODY – IKONKY */
+
+  .services{
+    padding:70px 0;
+    background-attachment:scroll;
+  }
+
+  .services-wrap{
+    display:grid;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:40px 20px;
+  }
+
+  .service{
+    font-size:1.6rem;
+  }
+
+  .service img{
+    width:80px;
+    height:80px;
+  }
+
+
+  /* HLAVNÍ GALERIE */
+
+  .gallery{
+    padding:90px 0 60px;
+  }
+
+  .gallery-grid,
+  .hidden-gallery{
+    grid-template-columns:repeat(4,minmax(0,1fr));
+    gap:15px;
+  }
+
+  .show-more{
+    margin-top:40px;
+  }
+
+
+  /* SALONKY */
+
+  .salons{
+    padding:70px 0 10px;
+  }
+
+  .salon{
+    margin-bottom:65px;
+  }
+
+  .salon h3{
+    font-size:3.3rem;
+    line-height:1.1;
+    margin-bottom:35px;
+  }
+
+  .salon-grid{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+  }
+
+  .salon-grid img,
+  .salon-grid video{
+    width:calc((100% - 20px) / 2);
+    max-width:400px;
+  }
+
+
+  /* OSLAVY */
+
+  .parties{
+    padding:80px 0 90px;
+  }
+
+  .party-subtitle{
+    max-width:650px;
+    margin-bottom:40px;
+    font-size:1rem;
+  }
+
+  .party-gallery{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    align-items:flex-start;
+    gap:25px;
+  }
+
+  .party-gallery img{
+    width:calc((100% - 25px) / 2);
+    max-width:420px;
+    height:auto;
+  }
+
+  .party-gallery-title{
+    font-size:3rem;
+    margin:60px 0 30px;
+  }
+
+
+  /* VIDEA Z OSLAV */
+
+  .video-grid{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:20px;
+  }
+
+  .video-grid video{
+    width:100%;
+    aspect-ratio:1/1;
+    object-fit:cover;
+  }
+
+
+  /* MENÍČKO */
+
+  .menu-section{
+    padding:80px 0 90px;
+  }
+
+  .menu-subtitle{
+    margin-bottom:35px;
+  }
+
+  .book-wrap{
+    display:flex;
+    align-items:flex-start;
+    justify-content:center;
+    gap:15px;
+  }
+
+  .flipbook{
+    width:100%;
+    max-width:760px;
+    min-width:0;
+    background:transparent;
+    box-shadow:none;
+  }
+
+  .flip-btn{
+    width:48px;
+    height:48px;
+    font-size:1rem;
+  }
+
+  .book-wrap > .desktop-btn{
+    margin-top:22vw;
+  }
+
+  .buttons-row{
+    display:none;
+  }
+
+
+  /* ZAHRÁDKA */
+
+  .garden{
+    padding:80px 0;
+  }
+
+  .garden-grid{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:20px;
+  }
+
+
+  /* KONTAKT */
+
+  .contact{
+    padding:90px 0 0;
+  }
+
+  .contact-top{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:30px;
+    margin-bottom:60px;
+  }
+
+  .contact h2{
+    font-size:4rem;
+    margin-bottom:30px;
+  }
+
+  .contact-info{
+    font-size:1rem;
+    gap:20px;
+    overflow-wrap:anywhere;
+  }
+
+  .opening{
+    margin-top:20px;
+    font-size:1.2rem;
+  }
+
+  .opening-note{
+    margin-top:0;
+  }
+
+  .admission{
+    margin-top:15px;
+  }
+
+  .payments-desktop{
+    flex-direction:column;
+    align-items:center;
+    gap:12px;
+    margin-top:25px;
+  }
+
+  .payments span{
+    font-size:1.2rem;
+  }
+
+  .contact iframe{
+    height:420px;
+  }
+
+
+  /* FOOTER */
+
+  footer{
+    padding:30px 20px;
+  }
+
+  .footer-content{
+    font-size:.9rem;
+    gap:8px;
+  }
+
+
+  /* ODSTRANĚNÍ HOVER EFEKTŮ
+     NA DOTYKOVÝCH TABLETECH */
+
+  @media (hover:none){
+
+    .gallery-item:hover img,
+    .salon-grid img:hover,
+    .salon-grid video:hover,
+    .garden-grid img:hover,
+    .service:hover img,
+    .show-more:hover{
+      transform:none;
+    }
+
+    .flip-btn:hover{
+      background:var(--green);
+      color:white;
+      transform:none;
+    }
+
+  }
+
+}
+
 </style>
 </head>
 

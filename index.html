@@ -1120,6 +1120,7 @@ footer{
   min-height:90vw;
   background:transparent;
   box-shadow:none;
+  touch-action:pan-y;
 }
 
 .buttons-row{
@@ -1976,6 +1977,40 @@ videos.forEach(video => {
   });
 
 });
+
+  /* MOBIL – SWIPE MENÍČKA */
+
+const swipeBook = document.querySelector('.flipbook');
+
+let touchStartX = 0;
+let touchStartY = 0;
+
+swipeBook.addEventListener('touchstart', (e) => {
+  touchStartX = e.touches[0].clientX;
+  touchStartY = e.touches[0].clientY;
+}, { passive:true });
+
+swipeBook.addEventListener('touchend', (e) => {
+
+  if(window.innerWidth > 768) return;
+
+  const diffX = e.changedTouches[0].clientX - touchStartX;
+  const diffY = e.changedTouches[0].clientY - touchStartY;
+
+  if(Math.abs(diffX) < 50) return;
+  if(Math.abs(diffX) <= Math.abs(diffY)) return;
+
+  if(diffX < 0 && currentSpread < spreads.length - 1){
+    currentSpread++;
+    updateBook();
+  }
+
+  if(diffX > 0 && currentSpread > 0){
+    currentSpread--;
+    updateBook();
+  }
+
+}, { passive:true });
 
 
 </script>

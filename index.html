@@ -1699,6 +1699,27 @@ footer{
 
 }
 
+  /* HERO – optimalizovaná úvodní animace */
+
+.hero-content{
+  animation:heroEntrance 0.9s ease-out both;
+}
+
+@keyframes heroEntrance{
+  from{
+    transform:translateY(40px);
+  }
+  to{
+    transform:translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion:reduce){
+  .hero-content{
+    animation:none;
+  }
+}
+
 </style>
 </head>
 
@@ -1768,7 +1789,7 @@ footer{
 
 <section class="hero" id="home">
 
-  <div class="container hero-content reveal">
+  <div class="container hero-content">
 
     <div class="hero-small">
       Vítejte v našem Dětském světě
